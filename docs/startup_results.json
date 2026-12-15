@@ -2,8 +2,8 @@
   "app": "AI校园学习陪伴助手",
   "expected_version": "1.5.0",
   "remote_version": "1.5.0",
-  "base_url": "http://127.0.0.1:5056",
-  "time": "2026-11-06T09:41:18",
+  "base_url": "http://localhost:5000",
+  "time": "2026-12-15T23:41:56",
   "passed": 26,
   "total": 26,
   "checks": [
@@ -60,7 +60,7 @@
     {
       "name": "S7 GET /api/overview",
       "ok": true,
-      "detail": "HTTP 200 / 1159 字节"
+      "detail": "HTTP 200 / 1101 字节"
     },
     {
       "name": "S7 GET /api/hardware/status",
@@ -70,22 +70,22 @@
     {
       "name": "S7 GET /api/focus/sessions",
       "ok": true,
-      "detail": "HTTP 200 / 1579 字节"
+      "detail": "HTTP 200 / 1354 字节"
     },
     {
       "name": "S7 GET /api/courses",
       "ok": true,
-      "detail": "HTTP 200 / 2426 字节"
+      "detail": "HTTP 200 / 2322 字节"
     },
     {
       "name": "S7 GET /api/courses/1/materials",
       "ok": true,
-      "detail": "HTTP 200 / 3062 字节"
+      "detail": "HTTP 200 / 2922 字节"
     },
     {
       "name": "S7 GET /api/wrong-questions",
       "ok": true,
-      "detail": "HTTP 200 / 13122 字节"
+      "detail": "HTTP 200 / 12711 字节"
     },
     {
       "name": "S7 GET /api/study/mindmap.svg?subject=math",

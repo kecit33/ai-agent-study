@@ -38,7 +38,10 @@ def check_due_tasks() -> list:
     fired = []
     for r in rows:
         res = notify_esp32(r["task_name"])
-        conn.execute("UPDATE review_tasks SET notified=1 WHERE id=?", (r["id"],))
+        # 未配置硬件或下发失败时保留 notified=0：任务还没真正提醒到用户，
+        # 提前标记会让「待复习任务」和硬件看板永远看不到这条任务。
+        if res.get("sent"):
+            conn.execute("UPDATE review_tasks SET notified=1 WHERE id=?", (r["id"],))
         fired.append({"id": r["id"], "task": r["task_name"], "result": res})
     conn.commit()
     conn.close()

@@ -67,9 +67,13 @@ def analyze_and_variant(wid: int, provider_name: str = None) -> dict:
 
 def mark_mastered(wid: int, mastered: bool = True) -> bool:
     conn = get_conn()
-    conn.execute("UPDATE wrong_questions SET mastered=? WHERE id=?", (1 if mastered else 0, wid))
-    conn.commit()
-    conn.close()
+    try:
+        if not conn.execute("SELECT 1 FROM wrong_questions WHERE id=?", (wid,)).fetchone():
+            raise ValueError("错题不存在")
+        conn.execute("UPDATE wrong_questions SET mastered=? WHERE id=?", (1 if mastered else 0, wid))
+        conn.commit()
+    finally:
+        conn.close()
     return True
 
 

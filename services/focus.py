@@ -16,14 +16,19 @@ def record_session(minutes: int, course_id=None, note: str = "",
     if minutes > 24 * 60:
         raise ValueError("单次专注时长异常（超过 24 小时）")
     conn = get_conn()
-    cur = conn.execute(
-        "INSERT INTO focus_sessions(course_id, minutes, note, started_at, ended_at, created_at) "
-        "VALUES(?,?,?,?,?,?)",
-        (course_id, minutes, (note or "").strip(), started_at or "", ended_at or "", _now()),
-    )
-    conn.commit()
-    sid = cur.lastrowid
-    conn.close()
+    try:
+        if course_id not in (None, "", 0):
+            if not conn.execute("SELECT 1 FROM courses WHERE id=?", (course_id,)).fetchone():
+                raise ValueError("课程不存在，请先选择或新建课程")
+        cur = conn.execute(
+            "INSERT INTO focus_sessions(course_id, minutes, note, started_at, ended_at, created_at) "
+            "VALUES(?,?,?,?,?,?)",
+            (course_id, minutes, (note or "").strip(), started_at or "", ended_at or "", _now()),
+        )
+        conn.commit()
+        sid = cur.lastrowid
+    finally:
+        conn.close()
     return {"id": sid, "minutes": minutes}
 
 

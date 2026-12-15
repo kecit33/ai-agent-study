@@ -1,0 +1,100 @@
+{
+  "generated_at": "2026-12-15T23:40:43",
+  "total": 18,
+  "passed": 18,
+  "failed": 0,
+  "errors": 0,
+  "cases": [
+    {
+      "name": "test_17_unknown_provider_falls_back",
+      "doc": "TestAgentFallback",
+      "ok": true
+    },
+    {
+      "name": "test_18_demo_completes",
+      "doc": "TestAgentFallback",
+      "ok": true
+    },
+    {
+      "name": "test_01_course_isolation",
+      "doc": "TestCourseMemory",
+      "ok": true
+    },
+    {
+      "name": "test_02_orphan_material_rejected",
+      "doc": "TestCourseMemory",
+      "ok": true
+    },
+    {
+      "name": "test_03_single_material_4000_chars",
+      "doc": "TestCourseMemory",
+      "ok": true
+    },
+    {
+      "name": "test_04_total_budget_12000_chars",
+      "doc": "TestCourseMemory",
+      "ok": true
+    },
+    {
+      "name": "test_05_empty_course_name_rejected",
+      "doc": "TestCourseMemory",
+      "ok": true
+    },
+    {
+      "name": "test_14_extension_whitelist",
+      "doc": "TestFileParsing",
+      "ok": true
+    },
+    {
+      "name": "test_15_docx_entity_unescape",
+      "doc": "TestFileParsing",
+      "ok": true
+    },
+    {
+      "name": "test_16_oversize_rejected",
+      "doc": "TestFileParsing",
+      "ok": true
+    },
+    {
+      "name": "test_09_missing_course_rejected",
+      "doc": "TestFocus",
+      "ok": true
+    },
+    {
+      "name": "test_10_valid_session_and_overview",
+      "doc": "TestFocus",
+      "ok": true
+    },
+    {
+      "name": "test_11_invalid_minutes_rejected",
+      "doc": "TestFocus",
+      "ok": true
+    },
+    {
+      "name": "test_12_due_task_not_marked_without_endpoint",
+      "doc": "TestHardware",
+      "ok": true
+    },
+    {
+      "name": "test_13_hardware_status_without_board",
+      "doc": "TestHardware",
+      "ok": true
+    },
+    {
+      "name": "test_06_missing_question_rejected_on_master",
+      "doc": "TestWrongQuestions",
+      "ok": true
+    },
+    {
+      "name": "test_07_mark_mastered_roundtrip",
+      "doc": "TestWrongQuestions",
+      "ok": true
+    },
+    {
+      "name": "test_08_orphan_question_rejected",
+      "doc": "TestWrongQuestions",
+      "ok": true
+    }
+  ],
+  "console": "test_17_unknown_provider_falls_back (__main__.TestAgentFallback.test_17_unknown_provider_falls_back) ... ok\ntest_18_demo_completes (__main__.TestAgentFallback.test_18_demo_completes) ... ok\ntest_01_course_isolation (__main__.TestCourseMemory.test_01_course_isolation) ... ok\ntest_02_orphan_material_rejected (__main__.TestCourseMemory.test_02_orphan_material_rejected) ... ok\ntest_03_single_material_4000_chars (__main__.TestCourseMemory.test_03_single_material_4000_chars) ... ok\ntest_04_total_budget_12000_chars (__main__.TestCourseMemory.test_04_total_budget_12000_chars) ... ok\ntest_05_empty_course_name_rejected (__main__.TestCourseMemory.test_05_empty_course_name_rejected) ... ok\ntest_14_extension_whitelist (__main__.TestFileParsing.test_14_extension_whitelist) ... ok\ntest_15_docx_entity_unescape (__main__.TestFileParsing.test_15_docx_entity_unescape) ... ok\ntest_16_oversize_rejected (__main__.TestFileParsing.test_16_oversize_rejected) ... ok\ntest_09_missing_course_rejected (__main__.TestFocus.test_09_missing_course_rejected) ... ok\ntest_10_valid_session_and_overview (__main__.TestFocus.test_10_valid_session_and_overview) ... ok\ntest_11_invalid_minutes_rejected (__main__.TestFocus.test_11_invalid_minutes_rejected) ... ok\ntest_12_due_task_not_marked_without_endpoint (__main__.TestHardware.test_12_due_task_not_marked_without_endpoint) ... ok\ntest_13_hardware_status_without_board (__main__.TestHardware.test_13_hardware_status_without_board) ... ok\ntest_06_missing_question_rejected_on_master (__main__.TestWrongQuestions.test_06_missing_question_rejected_on_master) ... ok\ntest_07_mark_mastered_roundtrip (__main__.TestWrongQuestions.test_07_mark_mastered_roundtrip) ... ok\ntest_08_orphan_question_rejected (__main__.TestWrongQuestions.test_08_orphan_question_rejected) ... ok\n\n----------------------------------------------------------------------\nRan 18 tests in 2.655s\n\nOK\n"
+}
