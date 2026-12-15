@@ -1,0 +1,12 @@
+<Slide style={{ width: 1280, height: 720, background: '#0F172A', padding: 60, fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei' }}>
+  <Box style={{ position: 'relative', width: '100%', height: '100%', justifyContent: 'center' }}>
+    <Box style={{ position: 'absolute', top: 40, right: 40, width: 260, height: 260, borderRadius: 130, background: '#2563EB', opacity: 0.10 }} />
+    <Box style={{ position: 'relative', zIndex: 1, gap: 24 }}>
+      <Text style={{ fontSize: 20, color: '#93C5FD', letterSpacing: 3 }}>杀手级功能</Text>
+      <Text style={{ fontSize: 96, fontWeight: 'bold', color: '#FFFFFF', lineHeight: 1.1 }}>课程记忆</Text>
+      <Box style={{ width: 160, height: 4, background: '#F59E0B', borderRadius: 2 }} />
+      <Text style={{ fontSize: 30, color: '#E2E8F0', lineHeight: 1.5, marginTop: 12 }}>按课程隔离　·　预算可控　·　不是 RAG</Text>
+      <Text style={{ fontSize: 20, color: '#94A3B8', lineHeight: 1.6, marginTop: 16 }}>上传的资料只进入当前课程上下文；单份最多取 4000 字，总量 12000 字以内。<br />切换课程，回答跟着切换，不会串课。</Text>
+    </Box>
+  </Box>
+</Slide>

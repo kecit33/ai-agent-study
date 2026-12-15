@@ -1,0 +1,22 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', padding: 60, fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei' }}>
+  <Box style={{ width: '100%', height: '100%', flexDirection: 'row', gap: 40 }}>
+    <Box style={{ width: 420, gap: 24, paddingTop: 20 }}>
+      <Text style={{ fontSize: 40, fontWeight: 'bold', color: '#1B2430' }}>关键模块</Text>
+      <Text style={{ fontSize: 40, fontWeight: 'bold', color: '#1B2430' }}>自动化单元测试</Text>
+      <Box style={{ width: 140, height: 3, background: '#2563EB' }} />
+      <Box style={{ flexDirection: 'row', alignItems: 'flex-end', gap: 12, marginTop: 8 }}>
+        <Text style={{ fontSize: 96, fontWeight: 'bold', color: '#2563EB', lineHeight: 1 }}>18</Text>
+        <Text style={{ fontSize: 24, color: '#475467', paddingBottom: 14 }}>/ 18 通过</Text>
+      </Box>
+      <Box style={{ gap: 12, marginTop: 8 }}>
+        <Text style={{ fontSize: 18, color: '#344054', lineHeight: 1.5 }}>标准库 unittest，零第三方依赖</Text>
+        <Text style={{ fontSize: 18, color: '#344054', lineHeight: 1.5 }}>临时 SQLite 隔离，不碰真实数据</Text>
+        <Text style={{ fontSize: 18, color: '#344054', lineHeight: 1.5 }}>覆盖 6 个模块：课程记忆、错题、专注、硬件、文件、智能体</Text>
+      </Box>
+    </Box>
+    <Box style={{ flex: 1, background: '#F5F7FA', borderRadius: 12, padding: 16, border: '1px solid #E4E9F0' }}>
+      <Image src="assets/unit_test.png" style={{ width: '100%', height: '100%', objectFit: 'contain', borderRadius: 6 }} />
+    </Box>
+  </Box>
+<Text style={{ position: 'absolute', left: 60, bottom: 24, fontSize: 14, color: '#475467' }}>无言以对 · Beta 冲刺发布会　|　06</Text>
+</Slide>

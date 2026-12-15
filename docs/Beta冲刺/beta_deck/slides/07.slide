@@ -1,0 +1,24 @@
+<Slide style={{ width: 1280, height: 720, background: '#0F172A', padding: 60, fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei' }}>
+  <Box style={{ width: '100%', height: '100%', gap: 28 }}>
+    <Box style={{ gap: 12 }}>
+      <Text style={{ fontSize: 20, color: '#93C5FD', letterSpacing: 3 }}>未来改进方向</Text>
+      <Text style={{ fontSize: 44, fontWeight: 'bold', color: '#FFFFFF' }}>接下来想做的三件事</Text>
+      <Box style={{ width: 140, height: 3, background: '#F59E0B' }} />
+    </Box>
+    <Box style={{ gap: 24, marginTop: 12, flex: 1 }}>
+      <Box style={{ flexDirection: 'row', gap: 24, alignItems: 'center' }}>
+        <Text style={{ fontSize: 36, fontWeight: 'bold', color: '#F59E0B' }}>一</Text>
+        <Text style={{ fontSize: 24, color: '#E2E8F0', lineHeight: 1.5 }}>接入真实厂商密钥做实测，验证多模型下的回答质量</Text>
+      </Box>
+      <Box style={{ flexDirection: 'row', gap: 24, alignItems: 'center' }}>
+        <Text style={{ fontSize: 36, fontWeight: 'bold', color: '#F59E0B' }}>二</Text>
+        <Text style={{ fontSize: 24, color: '#E2E8F0', lineHeight: 1.5 }}>课程记忆从全文预算升级为检索增强，资料多了也不靠前优先</Text>
+      </Box>
+      <Box style={{ flexDirection: 'row', gap: 24, alignItems: 'center' }}>
+        <Text style={{ fontSize: 36, fontWeight: 'bold', color: '#F59E0B' }}>三</Text>
+        <Text style={{ fontSize: 24, color: '#E2E8F0', lineHeight: 1.5 }}>完成 ESP32 实机联调，确认 OLED 引脚</Text>
+      </Box>
+    </Box>
+  </Box>
+<Text style={{ position: 'absolute', left: 60, bottom: 24, fontSize: 14, color: '#64748B' }}>无言以对 · Beta 冲刺发布会　|　07</Text>
+</Slide>

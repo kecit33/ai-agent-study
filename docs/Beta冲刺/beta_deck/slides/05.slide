@@ -1,0 +1,33 @@
+<Slide style={{ width: 1280, height: 720, background: '#F5F7FA', padding: 60, fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei' }}>
+  <Box style={{ width: '100%', height: '100%', gap: 24 }}>
+    <Box style={{ gap: 12 }}>
+      <Text style={{ fontSize: 40, fontWeight: 'bold', color: '#1B2430' }}>Beta 阶段：修掉三个会误报成功的问题</Text>
+      <Box style={{ width: 140, height: 3, background: '#2563EB' }} />
+    </Box>
+    <Box style={{ gap: 20, marginTop: 8, flex: 1 }}>
+      <Box style={{ flexDirection: 'row', gap: 20, alignItems: 'flex-start', paddingBottom: 18, borderBottom: '1px solid #E4E9F0' }}>
+        <Text style={{ fontSize: 32, fontWeight: 'bold', color: '#2563EB', width: 60 }}>01</Text>
+        <Box style={{ flex: 1, gap: 8 }}>
+          <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#1B2430' }}>标记不存在的错题，原来会返回成功</Text>
+          <Text style={{ fontSize: 18, color: '#475467', lineHeight: 1.5 }}>现在先查记录是否存在，不存在返回 400；前端不会再「假装标记成功」。</Text>
+        </Box>
+      </Box>
+      <Box style={{ flexDirection: 'row', gap: 20, alignItems: 'flex-start', paddingBottom: 18, borderBottom: '1px solid #E4E9F0' }}>
+        <Text style={{ fontSize: 32, fontWeight: 'bold', color: '#2563EB', width: 60 }}>02</Text>
+        <Box style={{ flex: 1, gap: 8 }}>
+          <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#1B2430' }}>专注记录原来能写进不存在的课程</Text>
+          <Text style={{ fontSize: 18, color: '#475467', lineHeight: 1.5 }}>现在 course_id 非空时先校验课程，避免学习概览里出现无人认领的孤儿记录。</Text>
+        </Box>
+      </Box>
+      <Box style={{ flexDirection: 'row', gap: 20, alignItems: 'flex-start' }}>
+        <Text style={{ fontSize: 32, fontWeight: 'bold', color: '#2563EB', width: 60 }}>03</Text>
+        <Box style={{ flex: 1, gap: 8 }}>
+          <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#1B2430' }}>没接开发板时，到期任务被误标「已提醒」</Text>
+          <Text style={{ fontSize: 18, color: '#475467', lineHeight: 1.5 }}>现在只有真正下发成功才标记 notified，失败保留状态，下次扫描还能重试。</Text>
+        </Box>
+      </Box>
+    </Box>
+    <Text style={{ fontSize: 17, color: '#667085' }}>修复后重跑四套原有回归，全部通过。</Text>
+  </Box>
+<Text style={{ position: 'absolute', left: 60, bottom: 24, fontSize: 14, color: '#475467' }}>无言以对 · Beta 冲刺发布会　|　05</Text>
+</Slide>
