@@ -1,7 +1,7 @@
 <Slide style={{ width: 1280, height: 720, background: '#FFFFFF', padding: 60, fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei' }}>
   <Box style={{ width: '100%', height: '100%', gap: 32 }}>
     <Box style={{ gap: 12 }}>
-      <Text style={{ fontSize: 40, fontWeight: 'bold', color: '#1B2430' }}>使用流程：六步走完</Text>
+      <Text style={{ fontSize: 40, fontWeight: 'bold', color: '#1B2430' }}>总体使用流程</Text>
       <Box style={{ width: 140, height: 3, background: '#2563EB' }} />
     </Box>
     <Box style={{ flexDirection: 'row', gap: 16, marginTop: 16 }}>
@@ -39,7 +39,7 @@
       </Box>
     </Box>
     <Box style={{ background: '#EEF3FB', borderRadius: 8, padding: 16, marginTop: 'auto' }}>
-      <Text style={{ fontSize: 18, color: '#344054' }}>没有任何密钥也能跑：内置演示模式自动回退，现场任何一台电脑都能直接体验。</Text>
+      <Text style={{ fontSize: 18, color: '#344054' }}>没有密钥也能跑：自动回退演示模式，现场电脑直接体验。</Text>
     </Box>
   </Box>
 <Text style={{ position: 'absolute', left: 60, bottom: 24, fontSize: 14, color: '#475467' }}>无言以对 · Beta 冲刺发布会　|　04</Text>

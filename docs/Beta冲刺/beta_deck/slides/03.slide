@@ -4,7 +4,7 @@
       <Image src="assets/chat_qa.png" style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'top', borderRadius: 6 }} />
     </Box>
     <Box style={{ flex: 1, gap: 24, paddingTop: 12 }}>
-      <Text style={{ fontSize: 36, fontWeight: 'bold', color: '#1B2430' }}>现场跑给你看</Text>
+      <Text style={{ fontSize: 36, fontWeight: 'bold', color: '#1B2430' }}>杀手功能现场演示</Text>
       <Box style={{ width: 100, height: 3, background: '#2563EB' }} />
       <Box style={{ gap: 18, marginTop: 8 }}>
         <Box style={{ flexDirection: 'row', gap: 12, alignItems: 'flex-start' }}>
@@ -21,7 +21,7 @@
         </Box>
       </Box>
       <Box style={{ background: '#EEF3FB', borderRadius: 8, padding: 16, marginTop: 16 }}>
-        <Text style={{ fontSize: 17, color: '#475467', lineHeight: 1.5 }}>这张图不是示意图：是在当前版本上真实提问、接口真实返回后截下来的。</Text>
+        <Text style={{ fontSize: 17, color: '#475467', lineHeight: 1.5 }}>当前版本真实提问、真实返回，不是示意图。</Text>
       </Box>
     </Box>
   </Box>
