@@ -12,7 +12,7 @@
       </Box>
       <Box style={{ flexDirection: 'row', gap: 24, alignItems: 'center' }}>
         <Text style={{ fontSize: 36, fontWeight: 'bold', color: '#F59E0B' }}>二</Text>
-        <Text style={{ fontSize: 24, color: '#E2E8F0', lineHeight: 1.5 }}>课程记忆从全文预算升级为检索增强，资料多了也不靠前优先</Text>
+        <Text style={{ fontSize: 24, color: '#E2E8F0', lineHeight: 1.5 }}>课程记忆从全文预算升级为检索增强，资料多了也能按相关性取内容</Text>
       </Box>
       <Box style={{ flexDirection: 'row', gap: 24, alignItems: 'center' }}>
         <Text style={{ fontSize: 36, fontWeight: 'bold', color: '#F59E0B' }}>三</Text>

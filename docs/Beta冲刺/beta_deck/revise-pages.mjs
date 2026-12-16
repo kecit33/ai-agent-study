@@ -7,6 +7,7 @@ export default async ({ slidep, fs }) => {
     { name: '04.slide', index: 3 },
     { name: '05.slide', index: 4 },
     { name: '06.slide', index: 5 },
+    { name: '07.slide', index: 6 },
     { name: '08.slide', index: 7 },
   ];
   for (const { name, index } of targets) {
