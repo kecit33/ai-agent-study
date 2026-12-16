@@ -1,45 +1,28 @@
-<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', padding: 60, fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei' }}>
-  <Box style={{ width: '100%', height: '100%', gap: 32 }}>
-    <Box style={{ gap: 12 }}>
-      <Text style={{ fontSize: 40, fontWeight: 'bold', color: '#1B2430' }}>总体使用流程</Text>
-      <Box style={{ width: 140, height: 3, background: '#2563EB' }} />
+<Slide style={{ width: 1280, height: 720, background: '#F5F7FA', padding: 60, fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei' }}>
+  <Box style={{ width: '100%', height: '100%', flexDirection: 'row', gap: 32 }}>
+    <Box style={{ width: 720, height: 590, background: '#FFFFFF', borderRadius: 12, border: '1px solid #E4E9F0', padding: 16, overflow: 'hidden' }}>
+      <Image src="assets/chat_qa.png" style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'top', borderRadius: 6 }} />
     </Box>
-    <Box style={{ flexDirection: 'row', gap: 16, marginTop: 16 }}>
-      <Box style={{ flex: 1, background: '#F5F7FA', borderRadius: 10, padding: 20, gap: 10 }}>
-        <Text style={{ fontSize: 30, fontWeight: 'bold', color: '#2563EB' }}>1</Text>
-        <Text style={{ fontSize: 20, fontWeight: 'bold', color: '#1B2430' }}>打开链接</Text>
-        <Text style={{ fontSize: 16, color: '#667085', lineHeight: 1.5 }}>输入 sharecode 进入</Text>
+    <Box style={{ flex: 1, gap: 24, paddingTop: 12 }}>
+      <Text style={{ fontSize: 36, fontWeight: 'bold', color: '#1B2430' }}>杀手功能现场演示</Text>
+      <Box style={{ width: 100, height: 3, background: '#2563EB' }} />
+      <Box style={{ gap: 18, marginTop: 8 }}>
+        <Box style={{ flexDirection: 'row', gap: 12, alignItems: 'flex-start' }}>
+          <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#2563EB' }}>01</Text>
+          <Text style={{ fontSize: 19, color: '#344054', lineHeight: 1.5 }}>当前课程：示例课程 · 数据结构</Text>
+        </Box>
+        <Box style={{ flexDirection: 'row', gap: 12, alignItems: 'flex-start' }}>
+          <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#2563EB' }}>02</Text>
+          <Text style={{ fontSize: 19, color: '#344054', lineHeight: 1.5 }}>提问「二叉树第 i 层最多有多少个结点？」</Text>
+        </Box>
+        <Box style={{ flexDirection: 'row', gap: 12, alignItems: 'flex-start' }}>
+          <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#2563EB' }}>03</Text>
+          <Text style={{ fontSize: 19, color: '#344054', lineHeight: 1.5 }}>回答开头标注「已绑定 示例课程：数据结构」</Text>
+        </Box>
       </Box>
-      <Box style={{ flex: 1, background: '#F5F7FA', borderRadius: 10, padding: 20, gap: 10 }}>
-        <Text style={{ fontSize: 30, fontWeight: 'bold', color: '#2563EB' }}>2</Text>
-        <Text style={{ fontSize: 20, fontWeight: 'bold', color: '#1B2430' }}>选 / 建课程</Text>
-        <Text style={{ fontSize: 16, color: '#667085', lineHeight: 1.5 }}>一门课一个上下文</Text>
+      <Box style={{ background: '#EEF3FB', borderRadius: 8, padding: 16, marginTop: 16 }}>
+        <Text style={{ fontSize: 17, color: '#475467', lineHeight: 1.5 }}>当前版本真实提问、真实返回，不是示意图。</Text>
       </Box>
-      <Box style={{ flex: 1, background: '#F5F7FA', borderRadius: 10, padding: 20, gap: 10 }}>
-        <Text style={{ fontSize: 30, fontWeight: 'bold', color: '#2563EB' }}>3</Text>
-        <Text style={{ fontSize: 20, fontWeight: 'bold', color: '#1B2430' }}>上传资料</Text>
-        <Text style={{ fontSize: 16, color: '#667085', lineHeight: 1.5 }}>粘贴文本或传文件</Text>
-      </Box>
-    </Box>
-    <Box style={{ flexDirection: 'row', gap: 16 }}>
-      <Box style={{ flex: 1, background: '#F5F7FA', borderRadius: 10, padding: 20, gap: 10 }}>
-        <Text style={{ fontSize: 30, fontWeight: 'bold', color: '#2563EB' }}>4</Text>
-        <Text style={{ fontSize: 20, fontWeight: 'bold', color: '#1B2430' }}>智能问答</Text>
-        <Text style={{ fontSize: 16, color: '#667085', lineHeight: 1.5 }}>带着课程上下文回答</Text>
-      </Box>
-      <Box style={{ flex: 1, background: '#F5F7FA', borderRadius: 10, padding: 20, gap: 10 }}>
-        <Text style={{ fontSize: 30, fontWeight: 'bold', color: '#2563EB' }}>5</Text>
-        <Text style={{ fontSize: 20, fontWeight: 'bold', color: '#1B2430' }}>资源包 / 错题本</Text>
-        <Text style={{ fontSize: 16, color: '#667085', lineHeight: 1.5 }}>自测题、总结、导出</Text>
-      </Box>
-      <Box style={{ flex: 1, background: '#F5F7FA', borderRadius: 10, padding: 20, gap: 10 }}>
-        <Text style={{ fontSize: 30, fontWeight: 'bold', color: '#2563EB' }}>6</Text>
-        <Text style={{ fontSize: 20, fontWeight: 'bold', color: '#1B2430' }}>番茄钟与看板</Text>
-        <Text style={{ fontSize: 16, color: '#667085', lineHeight: 1.5 }}>硬件联动为可选项</Text>
-      </Box>
-    </Box>
-    <Box style={{ background: '#EEF3FB', borderRadius: 8, padding: 16, marginTop: 'auto' }}>
-      <Text style={{ fontSize: 18, color: '#344054' }}>没有密钥也能跑：自动回退演示模式，现场电脑直接体验。</Text>
     </Box>
   </Box>
 <Text style={{ position: 'absolute', left: 60, bottom: 24, fontSize: 14, color: '#475467' }}>无言以对 · Beta 冲刺发布会　|　04</Text>

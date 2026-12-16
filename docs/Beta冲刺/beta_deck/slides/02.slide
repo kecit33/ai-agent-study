@@ -1,12 +1,34 @@
 <Slide style={{ width: 1280, height: 720, background: '#0F172A', padding: 60, fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei' }}>
-  <Box style={{ position: 'relative', width: '100%', height: '100%', justifyContent: 'center' }}>
-    <Box style={{ position: 'absolute', top: 40, right: 40, width: 260, height: 260, borderRadius: 130, background: '#2563EB', opacity: 0.10 }} />
-    <Box style={{ position: 'relative', zIndex: 1, gap: 24 }}>
-      <Text style={{ fontSize: 20, color: '#93C5FD', letterSpacing: 3 }}>杀手级功能</Text>
-      <Text style={{ fontSize: 96, fontWeight: 'bold', color: '#FFFFFF', lineHeight: 1.1 }}>课程记忆</Text>
-      <Box style={{ width: 160, height: 4, background: '#F59E0B', borderRadius: 2 }} />
-      <Text style={{ fontSize: 30, color: '#E2E8F0', lineHeight: 1.5, marginTop: 12 }}>按课程隔离　·　预算可控　·　不是 RAG</Text>
-      <Text style={{ fontSize: 20, color: '#94A3B8', lineHeight: 1.6, marginTop: 16 }}>上传的资料只进入当前课程上下文；单份最多取 4000 字，总量 12000 字以内。<br />切换课程，回答跟着切换，不会串课。</Text>
+  <Box style={{ position: 'relative', width: '100%', height: '100%', gap: 28 }}>
+    <Box style={{ position: 'absolute', top: -80, right: -60, width: 340, height: 340, borderRadius: 170, background: '#2563EB', opacity: 0.10 }} />
+    <Box style={{ gap: 12 }}>
+      <Text style={{ fontSize: 20, color: '#93C5FD', letterSpacing: 3 }}>为什么做</Text>
+      <Text style={{ fontSize: 44, fontWeight: 'bold', color: '#FFFFFF' }}>上课听得懂，复习时却问不清</Text>
+      <Box style={{ width: 140, height: 3, background: '#F59E0B' }} />
+    </Box>
+    <Box style={{ gap: 20, marginTop: 12, flex: 1 }}>
+      <Box style={{ flexDirection: 'row', gap: 20, alignItems: 'center' }}>
+        <Box style={{ width: 44, height: 44, borderRadius: 22, background: '#1E3A8A', justifyContent: 'center', alignItems: 'center' }}>
+          <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#93C5FD' }}>1</Text>
+        </Box>
+        <Text style={{ fontSize: 22, color: '#E2E8F0', lineHeight: 1.5 }}>课件、笔记、错题散在各处，复习时翻不到</Text>
+      </Box>
+      <Box style={{ flexDirection: 'row', gap: 20, alignItems: 'center' }}>
+        <Box style={{ width: 44, height: 44, borderRadius: 22, background: '#1E3A8A', justifyContent: 'center', alignItems: 'center' }}>
+          <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#93C5FD' }}>2</Text>
+        </Box>
+        <Text style={{ fontSize: 22, color: '#E2E8F0', lineHeight: 1.5 }}>问通用 AI，它不知道这门课到底讲了什么</Text>
+      </Box>
+      <Box style={{ flexDirection: 'row', gap: 20, alignItems: 'center' }}>
+        <Box style={{ width: 44, height: 44, borderRadius: 22, background: '#1E3A8A', justifyContent: 'center', alignItems: 'center' }}>
+          <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#93C5FD' }}>3</Text>
+        </Box>
+        <Text style={{ fontSize: 22, color: '#E2E8F0', lineHeight: 1.5 }}>换一门课再问，上一门课的内容跟着串进来</Text>
+      </Box>
+    </Box>
+    <Box style={{ background: '#1E293B', borderRadius: 10, padding: 20 }}>
+      <Text style={{ fontSize: 20, color: '#FCD34D', fontWeight: 'bold' }}>我们做的事：把课程资料变成随时能问、只答当前课程的私人助教。</Text>
     </Box>
   </Box>
+<Text style={{ position: 'absolute', left: 60, bottom: 24, fontSize: 14, color: '#64748B' }}>无言以对 · Beta 冲刺发布会　|　02</Text>
 </Slide>

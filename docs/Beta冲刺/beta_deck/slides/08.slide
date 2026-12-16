@@ -1,25 +1,33 @@
 <Slide style={{ width: 1280, height: 720, background: '#F5F7FA', padding: 60, fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei' }}>
   <Box style={{ width: '100%', height: '100%', gap: 24 }}>
     <Box style={{ gap: 12 }}>
-      <Text style={{ fontSize: 40, fontWeight: 'bold', color: '#1B2430' }}>现场体验与答问</Text>
+      <Text style={{ fontSize: 40, fontWeight: 'bold', color: '#1B2430' }}>Beta：修掉三个误报成功的问题</Text>
       <Box style={{ width: 140, height: 3, background: '#2563EB' }} />
     </Box>
-    <Box style={{ flexDirection: 'row', gap: 24, flex: 1, marginTop: 8 }}>
-      <Box style={{ flex: 1, background: '#FFFFFF', borderRadius: 12, padding: 24, border: '1px solid #E4E9F0', gap: 16 }}>
-        <Text style={{ fontSize: 26, fontWeight: 'bold', color: '#2563EB' }}>体验安排</Text>
-        <Text style={{ fontSize: 18, color: '#344054', lineHeight: 1.6 }}>随机请两位同学上台：</Text>
-        <Text style={{ fontSize: 18, color: '#344054', lineHeight: 1.6 }}>一位用已有课程提问；</Text>
-        <Text style={{ fontSize: 18, color: '#344054', lineHeight: 1.6 }}>一位新建课程、上传自己的资料再提问。</Text>
-        <Text style={{ fontSize: 17, color: '#667085', lineHeight: 1.5, marginTop: 8 }}>对比两次回答，看课程隔离是不是真的生效。</Text>
+    <Box style={{ gap: 20, marginTop: 8, flex: 1 }}>
+      <Box style={{ flexDirection: 'row', gap: 20, alignItems: 'flex-start', paddingBottom: 18, borderBottom: '1px solid #E4E9F0' }}>
+        <Text style={{ fontSize: 32, fontWeight: 'bold', color: '#2563EB', width: 60 }}>01</Text>
+        <Box style={{ flex: 1, gap: 8 }}>
+          <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#1B2430' }}>标记不存在的错题，原来会返回成功</Text>
+          <Text style={{ fontSize: 18, color: '#475467', lineHeight: 1.5 }}>现在先查记录是否存在，不存在返回 400；前端不会再误判成功。</Text>
+        </Box>
       </Box>
-      <Box style={{ flex: 1, background: '#FFFFFF', borderRadius: 12, padding: 24, border: '1px solid #E4E9F0', gap: 14 }}>
-        <Text style={{ fontSize: 26, fontWeight: 'bold', color: '#2563EB' }}>答问准备</Text>
-        <Text style={{ fontSize: 17, color: '#344054', lineHeight: 1.5 }}>没密钥为什么能用：内置演示模式自动回退</Text>
-        <Text style={{ fontSize: 17, color: '#344054', lineHeight: 1.5 }}>为什么不是 RAG：不做向量检索，按预算拼上下文</Text>
-        <Text style={{ fontSize: 17, color: '#344054', lineHeight: 1.5 }}>硬件没接会不会影响：不会，主体功能不降级</Text>
-        <Text style={{ fontSize: 17, color: '#344054', lineHeight: 1.5 }}>数据存在哪：本地 SQLite，参数化查询</Text>
+      <Box style={{ flexDirection: 'row', gap: 20, alignItems: 'flex-start', paddingBottom: 18, borderBottom: '1px solid #E4E9F0' }}>
+        <Text style={{ fontSize: 32, fontWeight: 'bold', color: '#2563EB', width: 60 }}>02</Text>
+        <Box style={{ flex: 1, gap: 8 }}>
+          <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#1B2430' }}>专注记录原来能写进不存在的课程</Text>
+          <Text style={{ fontSize: 18, color: '#475467', lineHeight: 1.5 }}>现在 course_id 非空时先校验课程，避免学习概览里出现无人认领的孤儿记录。</Text>
+        </Box>
+      </Box>
+      <Box style={{ flexDirection: 'row', gap: 20, alignItems: 'flex-start' }}>
+        <Text style={{ fontSize: 32, fontWeight: 'bold', color: '#2563EB', width: 60 }}>03</Text>
+        <Box style={{ flex: 1, gap: 8 }}>
+          <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#1B2430' }}>没接开发板时，到期任务被误标「已提醒」</Text>
+          <Text style={{ fontSize: 18, color: '#475467', lineHeight: 1.5 }}>现在只有真正下发成功才标记 notified，失败保留状态，下次扫描还能重试。</Text>
+        </Box>
       </Box>
     </Box>
+    <Text style={{ fontSize: 17, color: '#667085' }}>修复后重跑四套原有回归，全部通过。</Text>
   </Box>
 <Text style={{ position: 'absolute', left: 60, bottom: 24, fontSize: 14, color: '#475467' }}>无言以对 · Beta 冲刺发布会　|　08</Text>
 </Slide>

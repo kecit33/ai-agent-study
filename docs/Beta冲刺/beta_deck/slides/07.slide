@@ -1,24 +1,38 @@
-<Slide style={{ width: 1280, height: 720, background: '#0F172A', padding: 60, fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei' }}>
-  <Box style={{ width: '100%', height: '100%', gap: 28 }}>
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', padding: 60, fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei' }}>
+  <Box style={{ width: '100%', height: '100%', gap: 20 }}>
     <Box style={{ gap: 12 }}>
-      <Text style={{ fontSize: 20, color: '#93C5FD', letterSpacing: 3 }}>未来改进方向</Text>
-      <Text style={{ fontSize: 44, fontWeight: 'bold', color: '#FFFFFF' }}>接下来想做的三件事</Text>
-      <Box style={{ width: 140, height: 3, background: '#F59E0B' }} />
+      <Text style={{ fontSize: 40, fontWeight: 'bold', color: '#1B2430' }}>界面巡览</Text>
+      <Box style={{ width: 140, height: 3, background: '#2563EB' }} />
     </Box>
-    <Box style={{ gap: 24, marginTop: 12, flex: 1 }}>
-      <Box style={{ flexDirection: 'row', gap: 24, alignItems: 'center' }}>
-        <Text style={{ fontSize: 36, fontWeight: 'bold', color: '#F59E0B' }}>一</Text>
-        <Text style={{ fontSize: 24, color: '#E2E8F0', lineHeight: 1.5 }}>接入真实厂商密钥做实测，验证多模型下的回答质量</Text>
+    <Box style={{ flexDirection: 'row', gap: 16, flex: 1 }}>
+      <Box style={{ flex: 1, gap: 10 }}>
+        <Box style={{ flex: 1, background: '#F5F7FA', borderRadius: 10, border: '1px solid #E4E9F0', padding: 8, overflow: 'hidden' }}>
+          <Image src="assets/dashboard.png" style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'top', borderRadius: 6 }} />
+        </Box>
+        <Text style={{ fontSize: 17, color: '#344054', fontWeight: 'bold' }}>学习概览：数字卡片直连模块</Text>
       </Box>
-      <Box style={{ flexDirection: 'row', gap: 24, alignItems: 'center' }}>
-        <Text style={{ fontSize: 36, fontWeight: 'bold', color: '#F59E0B' }}>二</Text>
-        <Text style={{ fontSize: 24, color: '#E2E8F0', lineHeight: 1.5 }}>课程记忆从全文预算升级为检索增强，资料多了也能按相关性取内容</Text>
-      </Box>
-      <Box style={{ flexDirection: 'row', gap: 24, alignItems: 'center' }}>
-        <Text style={{ fontSize: 36, fontWeight: 'bold', color: '#F59E0B' }}>三</Text>
-        <Text style={{ fontSize: 24, color: '#E2E8F0', lineHeight: 1.5 }}>完成 ESP32 实机联调，确认 OLED 引脚</Text>
+      <Box style={{ flex: 1, gap: 10 }}>
+        <Box style={{ flex: 1, background: '#F5F7FA', borderRadius: 10, border: '1px solid #E4E9F0', padding: 8, overflow: 'hidden' }}>
+          <Image src="assets/memory.png" style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'top', borderRadius: 6 }} />
+        </Box>
+        <Text style={{ fontSize: 17, color: '#344054', fontWeight: 'bold' }}>课程记忆：按课程管理资料</Text>
       </Box>
     </Box>
+    <Box style={{ flexDirection: 'row', gap: 16, flex: 1 }}>
+      <Box style={{ flex: 1, gap: 10 }}>
+        <Box style={{ flex: 1, background: '#F5F7FA', borderRadius: 10, border: '1px solid #E4E9F0', padding: 8, overflow: 'hidden' }}>
+          <Image src="assets/study.png" style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'top', borderRadius: 6 }} />
+        </Box>
+        <Text style={{ fontSize: 17, color: '#344054', fontWeight: 'bold' }}>资源包：自测题与总结导出</Text>
+      </Box>
+      <Box style={{ flex: 1, gap: 10 }}>
+        <Box style={{ flex: 1, background: '#F5F7FA', borderRadius: 10, border: '1px solid #E4E9F0', padding: 8, overflow: 'hidden' }}>
+          <Image src="assets/hardware.png" style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'top', borderRadius: 6 }} />
+        </Box>
+        <Text style={{ fontSize: 17, color: '#344054', fontWeight: 'bold' }}>硬件看板：到点提醒与状态</Text>
+      </Box>
+    </Box>
+    <Text style={{ fontSize: 14, color: '#98A2B3' }}>以上均为当前版本实际界面截图</Text>
   </Box>
-<Text style={{ position: 'absolute', left: 60, bottom: 24, fontSize: 14, color: '#64748B' }}>无言以对 · Beta 冲刺发布会　|　07</Text>
+<Text style={{ position: 'absolute', left: 60, bottom: 24, fontSize: 14, color: '#475467' }}>无言以对 · Beta 冲刺发布会　|　07</Text>
 </Slide>
