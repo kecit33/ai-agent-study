@@ -1,5 +1,23 @@
 # AI 校园学习陪伴助手
 
+## 最新交付与快速导航（截至 2026-12-27）
+
+| 项目 | 地址 / 路径 |
+|---|---|
+| 线上运行（V1.5.0） | https://ai-campus-companion.app.workbuddy.host/?sharecode=CEUN7FBTFJ （`sharecode` 必须原样保留） |
+| 仓库与版本发布 | https://github.com/kecit33/ai-agent-study · [8 个 release（v1.0.0～v1.5.0）](https://github.com/kecit33/ai-agent-study/releases) |
+| 学期总结博客 | [轻舟已过万重山——2026秋软工实践团队总结](docs/学期总结/轻舟已过万重山——2026秋软工实践团队总结.md)（含自定义封面与 8 张真实配图、最终部署方式与地址） |
+| Alpha 冲刺 | [冲刺计划](docs/Alpha冲刺/无言以对-冲刺计划.md) · [冲刺总结](docs/Alpha冲刺/无言以对-冲刺总结.md) |
+| Beta 冲刺 | [Beta 冲刺博客](docs/Beta冲刺/无言以对-beta冲刺.md) · [13 页发布会 PPT](docs/Beta冲刺/beta_deck/无言以对-Beta发布会.pptx) |
+| 第二次团队作业 | `docs/第二次团队作业/`（博客、国标设计说明书 PDF、16 页墨刀原型说明、11 张编号设计图） |
+| 答辩材料 | [28 页答辩 PPT](docs/AI校园学习陪伴助手_团队展示与需求分析.pptx) · [国标需求规格说明书](docs/软件需求规格说明书.md) |
+| 冲刺视频 | [sprint.mp4](sprint.mp4) |
+| 单元测试 | `python tests/test_core.py`（18 项用例，结果见 `tests/core_results.json`） |
+
+> 下方是 11-05～11-06 的版本迭代公告；期末文档与最终部署教程以上表和 `docs/学期总结/` 为准。
+
+---
+
 一款面向大学生课程学习场景、基于大模型智能体的 **Web 应用**（浏览器访问，B/S 架构）。智能体（GPT / 文心一言 / Kimi / Claude / 任意 OpenAI 兼容端点）以**可插拔**方式集成进自研系统，而非直接套用官方聊天页；具备「课程记忆智能体」「AI 错题本与定向出题」「学科学习资源包（题目 / 总结 / 文章 / 资料 / 思维导图）」等杀手级功能，并预留 ESP32 硬件联动（加分项）。
 
 > 课程作业 · 智能体开发 · 2026
@@ -401,6 +419,11 @@ SHARECODE=CEUN7FBTFJ python docs/study_check.py   # 线上 25 项；模型联网
 - `docs/硬件交互说明.md` —— 6 个硬件交互点全清单与演示步骤
 - `docs/blog/AI校园学习陪伴助手_博客园文章.md` —— 技术复盘长文（13 张配图，已同步 V1.5.0 口径）
 - `docs/ui/*.png` —— 深/浅色界面真实渲染截图
+- `docs/学期总结/轻舟已过万重山——2026秋软工实践团队总结.md` —— 学期总结博客（自定义封面 + 8 张真实配图、投入与产出、最终部署方式与地址、两位组员学期回顾、致谢）
+- `docs/Alpha冲刺/无言以对-冲刺计划.md`、`无言以对-冲刺总结.md` —— Alpha 冲刺计划与总结
+- `docs/Beta冲刺/无言以对-beta冲刺.md`、`beta_deck/无言以对-Beta发布会.pptx` —— Beta 冲刺博客与 13 页发布会 PPT
+- `docs/第二次团队作业/` —— 第二次团队作业全套材料（博客、系统设计说明书 23 页 PDF、数据库设计说明书 16 页 PDF、11 张编号设计图、引脚级硬件连接图）
+- `tests/test_core.py` —— 18 项自动化单元测试（临时 SQLite 隔离，结果见 `tests/core_results.json`）
 
 > 注：PPT 与需求文档中的图表为 SVG 矢量图，请使用 PowerPoint 2016+ 或 WPS 打开以获得最佳效果。
 > **V1.5.0 已同步（2026-11-06）**：SRS 按最新产物整体重写，不再是 V1.1 / V1.2 的增量补丁。迭代表补齐 V1.2.1 / V1.3.0 / V1.4.0 / V1.4.1 / V1.5.0；功能表重写为 F01–F37（含 V1.5.0 的 11 项健壮性修复），接口表对齐 `server.py` 全部 **40 条路由**，数据实体对齐 **8 张表**，类图 / 架构图 / 思维导图移除已删除的 Flask `app.py` 与「四大厂商 / 8 模块」旧口径；验收标准重写为 **A01–A39 可判定条款**并附本地 / 线上实测对照。新增第 11 章「范围边界与不予承诺」，把未实机、未实测、未实现的能力明确排除在验收之外。
@@ -412,7 +435,7 @@ SHARECODE=CEUN7FBTFJ python docs/study_check.py   # 线上 25 项；模型联网
 
 ## 十、版本迭代与提交规范
 
-本地仓库按模块**逐步提交**（不是一次性打包），共 44 个 commit，其中前 16 个与需求文档的迭代记录表对应；远端 `main` 分支已按相同顺序重建。用 `git log --oneline` 可查看：
+本地仓库按模块**逐步提交**（不是一次性打包），下表为 11-05 的**前 44 个 commit**，其中前 16 个与需求文档的迭代记录表对应；截至 2026-12-27 仓库累计百余次提交、278 个跟踪文件，完整顺序见 `git log --oneline`。
 
 | # | 阶段 | 提交说明 |
 |---|---|---|
@@ -463,6 +486,6 @@ SHARECODE=CEUN7FBTFJ python docs/study_check.py   # 线上 25 项；模型联网
 
 - 分支：`main`；忽略：`data/`、`__pycache__/`、`.env`、`docs/.slidep/`、`docs/pptx/defense/`、构建缓存与中间 pptx（**新版 PPT 的 DESIGN.md / gen_slides.py / slides / assets 已入库，可复现**）。
 - GitHub 仓库名不含空格，实际采用 `ai-agent-study`；本地 `origin` 已指向 `https://github.com/kecit33/ai-agent-study.git`。
-- 远端 `main` 已按本地顺序逐步追加至全部 **44 个提交 / 89 个文件**（含中文提交说明与二进制文档）；因 `github.com:443` 直连不稳定，推送使用 `docs/push_to_github.py --start N --parent <远端HEAD>` 经 `api.github.com` Git Data API 完成，逐文件 blob 与本地一致。推送工具已加入持久化 blob 缓存与 8 次重试，可应对网关间歇 500/502。
+- 早期因 `github.com:443` 直连不稳定，推送曾使用 `docs/push_to_github.py` 经 `api.github.com` Git Data API 完成；11-22 合并两段无共同祖先历史后，改用 `git push origin main` 直接同步。当前远端 `main` 与本地完全一致。
 - 双击启动入口：`start.bat` → `launch.py` → `server.py`（版本指纹探测、端口自动顺延、自动开浏览器）。
 - 博客园技术复盘文章：`docs/blog/AI校园学习陪伴助手_博客园文章.md`（13 张配图在 `docs/blog/assets/`，由 `docs/blog/build_images.py` 用无头浏览器生成；文章已按 V1.5.0 重写并逐条对齐仓库实现）。
