@@ -544,7 +544,7 @@ SHARECODE=CEUN7FBTFJ python docs/demo_check.py
 - **在线应用**：上面的公网链接，用 `python server.py` 启动，Build 阶段零依赖。发布平台会整目录上传，因此 `data/` 里的数据会一起覆盖线上——发布前务必确认数据目录内容。
 - **代码仓库**：<https://github.com/kecit33/ai-agent-study>（Public，`main` 分支）。本地按模块拆成 **60 余个独立 commit、90 余个受版本控制的文件**；远端同步并非每次本地提交都立即执行，仓库内容以 GitHub 页面为准，本文描述的是本地 + 线上实况。
 - **部署配置**：根目录 `render.yaml` 是 Render Blueprint，声明服务类型、`python server.py`、健康检查 `/api/status` 与 `ACTIVE_PROVIDER=demo`。
-- **需求与答辩材料**：`docs/软件需求规格说明书.docx`（含迭代记录表、项目标志、思维导图、类图、验收标准）、`docs/AI校园学习陪伴助手_答辩.pptx`。
+- **需求与答辩材料**：`docs/软件需求规格说明书.docx`（含迭代记录表、项目标志、思维导图、类图、验收标准）、`docs/AI校园学习陪伴助手_团队展示与需求分析.pptx`。
 - **自查与验收记录**：`docs/自我检查报告.md`（十节，含三轮自查的复现证据）、`docs/*_results.json` 与 `*_线上.json` 双份结果。
 
 提交历史按模块拆分，不是一次性打包：`骨架 → 数据层 → 智能体抽象/厂商/工厂 → 业务服务 → 硬件 → Flask API → 零依赖 server → 前端 → 验收脚本 → 文档 → 部署配置 → 迭代记录 → 三轮自查修复 → 线上复验证据`。`git log --oneline` 能完整看到演进过程。
